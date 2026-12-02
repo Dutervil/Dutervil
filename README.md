@@ -2,7 +2,7 @@
 
 # Dutervil Wadson
 
-### Software Engineer · Java & Spring Boot · Founder of Zenthrox Software Solutions
+### Programmer Analyst at Zanmi Lasante · Java & Spring Boot · Founder of Zenthrox Software Solutions
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=14B8A6&center=true&vCenter=true&width=620&lines=Backend+architecture+%26+microservices;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Angular;Secure%2C+scalable+SaaS+platforms;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+CI%2FCD+%E2%80%A2+AWS" alt="Typing SVG" /></a>
 
@@ -19,9 +19,9 @@
 
 ## 👨‍💻 About me
 
-I'm a **results-driven software engineer with 4+ years of experience** designing and building backend systems, secure APIs and full-stack business applications. I specialise in **Java and Spring Boot**, microservice architectures, system integrations and automation, and I ship them to production with Docker and CI/CD pipelines.
+I'm a **Programmer Analyst and software engineer with 4+ years of experience** designing and building backend systems, secure APIs and full-stack business applications. I specialise in **Java and Spring Boot**, microservice architectures, system integrations and automation, and I ship them to production with Docker and CI/CD pipelines.
 
-- 🏥 **Currently** building and integrating healthcare software at **Zanmi Lasante** (OpenMRS ecosystem).
+- 🏥 **Currently Programmer Analyst at [Zanmi Lasante](https://www.pih.org/country/haiti)** (Partners In Health), analysing needs and building and integrating healthcare software in the OpenMRS ecosystem.
 - 🚀 **Founder of [Zenthrox Software Solutions](https://zenthroxsoftwaresolutions.com)**, a software development company that designs, builds and runs SaaS platforms for schools, pharmacies, churches and real estate.
 - 🇨🇦 **Open to** full-time Software Developer / Backend Engineer roles and **relocation to Canada**.
 - 🌍 **Languages:** French · English · Haitian Creole
@@ -62,12 +62,35 @@ Other systems I have engineered:
 - ☁️ **CloudFile**: Spring Boot REST API for file storage integrated with **Amazon S3** through the AWS SDK for Java.
 - 🛒 **E-commerce & airline microservices**: distributed Spring Boot services with event-driven communication.
 
-### 📂 Public repositories worth a look
+### 🌱 Spring Boot projects (public)
 
-[![Formation-DevOps](https://github-readme-stats.vercel.app/api/pin/?username=Dutervil&repo=Formation-DevOps&theme=transparent&hide_border=true&title_color=14B8A6&icon_color=14B8A6)](https://github.com/Dutervil/Formation-DevOps)
-[![kafka-demo](https://github-readme-stats.vercel.app/api/pin/?username=Dutervil&repo=kafka-demo&theme=transparent&hide_border=true&title_color=14B8A6&icon_color=14B8A6)](https://github.com/Dutervil/kafka-demo)
-[![image-upload-api](https://github-readme-stats.vercel.app/api/pin/?username=Dutervil&repo=image-upload-api&theme=transparent&hide_border=true&title_color=14B8A6&icon_color=14B8A6)](https://github.com/Dutervil/image-upload-api)
-[![angular-signal-forms](https://github-readme-stats.vercel.app/api/pin/?username=Dutervil&repo=angular-signal-forms&theme=transparent&hide_border=true&title_color=14B8A6&icon_color=14B8A6)](https://github.com/Dutervil/angular-signal-forms)
+| Repository | Description | Key technologies |
+|---|---|---|
+| [**netflixclone-backend**](https://github.com/Dutervil/netflixclone-backend) | Streaming platform backend with user accounts, authentication and email notifications | Spring Security · JWT · Spring Mail · JPA · MySQL · Validation |
+| [**user-managment-template**](https://github.com/Dutervil/user-managment-template) | Reusable user management starter: registration, login, roles, email verification | Spring Security · JWT · PostgreSQL · JPA / JDBC · Spring Mail |
+| [**image-upload-api**](https://github.com/Dutervil/image-upload-api) | REST API to upload and serve images from cloud storage | Spring Boot · AWS SDK · Amazon S3 |
+| [**product-management**](https://github.com/Dutervil/product-management) | Product catalogue REST API with validation and tests | Spring Web MVC · Data JPA · MySQL · Validation |
+| [**product-api**](https://github.com/Dutervil/product-api) | CRUD REST API for products | Spring Web · Data JPA · MySQL · Validation |
+| [**BeneficiaireAPI**](https://github.com/Dutervil/BeneficiaireAPI) | Beneficiary management API with secured endpoints and email | Spring Security · Spring Mail · JPA · MySQL |
+| [**Post-System**](https://github.com/Dutervil/Post-System) | Secured post / content management backend | Spring Security · Data JPA · MySQL |
+| [**EducaSchoolManagementApiV1**](https://github.com/Dutervil/EducaSchoolManagementApiV1) | School management REST API (first version of my school ERP) | Spring Web · Data JPA · PostgreSQL |
+| [**Smart-contact**](https://github.com/Dutervil/Smart-contact) | Contact manager web application with server-side views | Spring MVC · Thymeleaf · JPA · MySQL |
+| [**EmployeeApi**](https://github.com/Dutervil/EmployeeApi) | Employee service REST API | Spring Web · Data JPA · MySQL |
+| [**postApiDemo**](https://github.com/Dutervil/postApiDemo) | REST API demo with validation | Spring Web · Data JPA · MySQL |
+| [**customerApiTest**](https://github.com/Dutervil/customerApiTest) | Customer REST API | Spring Web · Data JPA · MySQL |
+
+### 🧪 Hands-on labs (forked and studied)
+
+Repositories I forked to practise specific topics in depth:
+
+| Topic | Repositories |
+|---|---|
+| Event streaming | [kafka-demo](https://github.com/Dutervil/kafka-demo) |
+| Security | [spring-security-asymmetric-encryption](https://github.com/Dutervil/spring-security-asymmetric-encryption) · [angular-10-spring-boot-jwt-authentication](https://github.com/Dutervil/angular-10-spring-boot-jwt-authentication) · [avis](https://github.com/Dutervil/avis) |
+| Observability | [observability-spring-grafana](https://github.com/Dutervil/observability-spring-grafana) (Actuator · Micrometer · Prometheus · Grafana) |
+| Cloud & Kubernetes | [springboot-aws-deploy](https://github.com/Dutervil/springboot-aws-deploy) · [k8s-deployment](https://github.com/Dutervil/k8s-deployment) · [springboot-crud-k8s](https://github.com/Dutervil/springboot-crud-k8s) |
+| Real-time | [spring-boot-websocket](https://github.com/Dutervil/spring-boot-websocket) |
+| DevOps | [Formation-Devops](https://github.com/Dutervil/Formation-Devops) · [terraform-zero-to-hero](https://github.com/Dutervil/terraform-zero-to-hero) |
 
 ---
 
@@ -83,8 +106,14 @@ Other systems I have engineered:
 ## 📊 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Dutervil&show_icons=true&theme=transparent&hide_border=true&title_color=14B8A6&icon_color=14B8A6&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dutervil&layout=compact&theme=transparent&hide_border=true&title_color=14B8A6&langs_count=8" alt="Top languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Dutervil&theme=transparent" alt="GitHub profile summary" />
+</p>
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Dutervil&theme=transparent" alt="Repositories per language" />
+  <img height="170" src="https://streak-stats.demolab.com?user=Dutervil&theme=transparent&hide_border=true&ring=14B8A6&fire=14B8A6&currStreakLabel=14B8A6" alt="GitHub streak" />
+</p>
+<p align="center">
+  <img src="https://ghchart.rshah.org/14B8A6/Dutervil" alt="Contribution chart" width="100%" />
 </p>
 
 ---
